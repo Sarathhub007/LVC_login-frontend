@@ -16,7 +16,7 @@ export default function LoginPage() {
         username,
         password,
       });
-      localStorage.setItem('userId', res.data.userId);
+      localStorage.setItem('userId',res.data.userId);
       navigate('/home');
     } catch (err) {
       setError(err.response?.data?.error || 'Login failed. Check server connection.');

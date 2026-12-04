@@ -13,7 +13,6 @@ export default function HomePage() {
       navigate('/');
       return;
     }
-
     axios.get(`http://localhost:8083/api/profile/${userId}`)
       .then((res) => setProfile(res.data))
       .catch(() => setError('Could not fetch profile data.'));
